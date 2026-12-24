@@ -63,6 +63,3 @@ The first three commands run the tests, verify archived checksums and compare de
 | [results/fields](results/fields) | 16 compressed NumPy histories and three homogeneous receiver records |
 | [report.py](report.py) | Seven figures and a PDF with reference-study explanations |
 
-## Limits and provenance
-
-This is an AI-assisted computational demonstration with synthetic data. AI generated the initial solver, experiment design, report and supporting materials. The scalar model describes anti-plane shear in an idealized two-dimensional strip. It omits dissipation, density contrast, mode conversion and actual transducer response. These results are not experimental measurements, inspection criteria or evidence of a qualification. Document any independent changes and tests when building on the study.
